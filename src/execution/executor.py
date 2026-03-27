@@ -1,9 +1,3 @@
-"""
-Order Executor.
-
-Handles the actual submission and management of orders through Interactive Brokers.
-"""
-
 import asyncio
 from typing import Optional
 from uuid import UUID
